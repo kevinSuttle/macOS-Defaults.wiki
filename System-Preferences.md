@@ -3,5 +3,5 @@
 ## Appearance
 Description | Property | Type | Values | Description
 |:--|:--|:--|:--|:--|:
-The Finder's UI highlight color. | `AppleAquaColorVariant` | `int` | `1` | Blue 
+For Buttons, Menus, and Windows. | `AppleAquaColorVariant` | `int` | `1` | Blue 
 | | | | `6` | Graphite
